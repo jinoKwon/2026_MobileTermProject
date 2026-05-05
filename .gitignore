@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# 빌드와 무관한 로컬 자료 (과제 PDF, 기획서 등)
+misc/
